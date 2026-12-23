@@ -8,7 +8,6 @@ import java.util.Random;
  * A playlist keeps tracks of titles and it has a name. An ArrayList of string
  * references stores titles.
  * 
- * @author UMCP CS Department
  *
  */
 
@@ -56,7 +55,6 @@ public class Playlist {
 	}
 
 	/**
-	 * Provided; please don't modify. toString for class
 	 * 
 	 * @return string with object info
 	 */
@@ -88,7 +86,7 @@ public class Playlist {
 	}
 
 	/**
-	 * Get method for the ArrayList of titles. You must avoid privacy leaks.
+	 * Get method for the ArrayList of titles. 
 	 * 
 	 * @return ArrayList with titles
 	 */
