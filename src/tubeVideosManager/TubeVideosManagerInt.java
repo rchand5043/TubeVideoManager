@@ -6,7 +6,6 @@ import java.util.Scanner;
 
 /**
  * Defines the functionality of the video manager. 
- * @author UMCP CS Department
  *
  */
 public interface TubeVideosManagerInt {
@@ -105,7 +104,7 @@ public interface TubeVideosManagerInt {
 	public Playlist searchForVideos(String playlistName, String title, int maximumDurationInMinutes, Genre genre);
 	
 	/**
-	 * Provided; please don't modify. Loads video information from the specified
+	 * Loads video information from the specified
 	 * file into the database represented by the ArrayList videoDatabase.
 	 * 
 	 * Information for a video will appear in the file as follows: title, url,
@@ -120,21 +119,19 @@ public interface TubeVideosManagerInt {
 	 * @param filename
 	 * @return true if data loaded; false otherwise
 	 * 
-	 *         This method is brought to you by Pepsi, the CS Department and the
-	 *         NFAB (National Foundation Against Bugs).
 	 */
 	public boolean loadVideosToDBFromFile(String filename, boolean printFeedback);
 	
 
 	/**
-	 * Provided; please don't modify. Statistics about video database and playlists
+	 * Statistics about video database and playlists
 	 * 
 	 * @return string with statistics
 	 */
 	public String getStats();
 	
 	/**
-	 * Provided; please don't modify. Generates HTML for the specified playlist in
+	 * Generates HTML for the specified playlist in
 	 * the specified file. An IllegalArgumentException will be thrown if any
 	 * parameter is null or if the playlist does not exist.
 	 */
