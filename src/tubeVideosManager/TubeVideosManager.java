@@ -9,16 +9,9 @@ import java.util.Scanner;
  * Implements the functionality of the videos manager. It implements the
  * TubeVideosManagerInt interface. The video manager keeps track of videos in an
  * ArrayList called videoDatabase. It also keeps track of playlists that have
- * been created using an Arraylist. We have declared these instance variables for
- * you.
+ * been created using an Arraylist. 
  * 
- * Feel free to add any private instance variables and private methods you
- * understand you need. Do not add static methods, static variables or any
- * public methods except a default constructor.
  * 
- * Some methods have been provided; do not modify them.
- * 
- * @author UMCP CS Department
  *
  */
 public class TubeVideosManager implements TubeVideosManagerInt {
@@ -284,7 +277,7 @@ public class TubeVideosManager implements TubeVideosManagerInt {
 	}
 
 	/**
-	 * Provided; please don't modify. Loads video information from the specified
+	 * Loads video information from the specified
 	 * file into the database represented by the ArrayList videoDatabase.
 	 * 
 	 * Information for a video will appear in the file as follows: title, url,
@@ -299,8 +292,6 @@ public class TubeVideosManager implements TubeVideosManagerInt {
 	 * @param filename
 	 * @return true if data loaded; false otherwise
 	 * 
-	 *         This method is brought to you by Pepsi, the CS Department and the
-	 *         NFAB (National Foundation Against Bugs).
 	 */
 	public boolean loadVideosToDBFromFile(String filename, boolean printFeedback) {
 		Scanner fileScanner;
@@ -353,7 +344,7 @@ public class TubeVideosManager implements TubeVideosManagerInt {
 	}
 
 	/**
-	 * Provided; please don't modify. Statistics about video database and playlists
+	 * Statistics about video database and playlists
 	 * 
 	 * @return string with statistics
 	 */
@@ -377,7 +368,7 @@ public class TubeVideosManager implements TubeVideosManagerInt {
 	}
 
 	/**
-	 * Provided; please don't modify. Generates HTML for the specified playlist in
+	 * Generates HTML for the specified playlist in
 	 * the specified file. An IllegalArgumentException will be thrown if any
 	 * parameter is null or if the playlist does not exist.
 	 */
@@ -401,9 +392,7 @@ public class TubeVideosManager implements TubeVideosManagerInt {
 
 	/* ***** Private methods ***** */
 	
-	/* Returns reference to playlist if found and null otherwise. You must implement
-	 * and use this method.  Feel free to use it during the implementation of other
-	 * methods.
+	/* Returns reference to playlist if found and null otherwise. 
 	 */
 	private Playlist findPlayListInternal(String playlistName) {
 		if (playlistName == null || playlistName.isBlank()) {
@@ -421,7 +410,7 @@ public class TubeVideosManager implements TubeVideosManagerInt {
 	}
 
 	/*
-	 * Provided; please don't modify. Generates full HTML document using body
+	 * Generates full HTML document using body
 	 * parameter as HTML document body.
 	 */
 	private static void generateHTMLPageWithBody(String filename, String body, boolean printFeedback) {
@@ -445,8 +434,6 @@ public class TubeVideosManager implements TubeVideosManagerInt {
 	}
 
 	/*
-	 * Provided; please don't modify.
-	 * 
 	 * Writes a string to a file
 	 */
 	private static boolean writeStringToFile(String filename, String data) {
