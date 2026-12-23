@@ -3,11 +3,9 @@ package tubeVideosManager;
 import java.util.ArrayList;
 
 /**
- * Sample driver that illustrates some of the functionality of the system you
- * need to implement. A text file with the generated output is part of this code
- * distribution. Feel free to use this driver to write your student tests.
- * 
- * @author UMCP CS Department
+ * Sample driver that illustrates some of the functionality of the system
+ * A text file with the generated output is part of this code
+ * distribution. 
  *
  */
 public class SampleDriver {
