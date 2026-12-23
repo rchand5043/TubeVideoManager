@@ -12,12 +12,7 @@ import tubeVideosManager.TubeVideosManager;
 import tubeVideosManager.Video;
 
 /**
- * 
- * You need student tests if you are asking for help during
- * office hours about bugs in your code. Feel free to use
- * tools available in TestingSupport.java
- * 
- * @author UMCP CS Department
+ *  Some additional testing I wrote to more thoroughly test each component of the system
  *
  */
 public class StudentTests {
